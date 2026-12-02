@@ -1,1 +1,1 @@
-alert("Trivial change 3");
+alert("Trivial change");
